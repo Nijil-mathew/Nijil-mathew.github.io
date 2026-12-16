@@ -1,0 +1,6 @@
+# Store web text files with LF endings; never convert binary files.
+* text=auto eol=lf
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary

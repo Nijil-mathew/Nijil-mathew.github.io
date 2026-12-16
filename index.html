@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nijil Mathew | Power Systems and Grid Connection</title>
+  <meta name="description" content="Nijil Mathew is a Research Assistant at the Siemens Swinburne Energy Transition Hub, Melbourne, working on grid connection and power system studies for inverter-based generation and BESS using PSS/E, PSCAD and PSS SINCAL.">
+  <meta name="author" content="Nijil Mathew">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1115" media="(prefers-color-scheme: dark)">
+
+  <!-- Site address. If you move to your own domain, replace every https://nijil-mathew.github.io/
+       in this file, sitemap.xml and robots.txt (see README.md). -->
+  <link rel="canonical" href="https://nijil-mathew.github.io/">
+  <meta property="og:url" content="https://nijil-mathew.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Nijil Mathew | Power Systems and Grid Connection">
+  <meta property="og:description" content="Grid connection and power system studies for inverter-based generation and BESS using PSS/E, PSCAD and PSS SINCAL.">
+  <meta property="og:image" content="https://nijil-mathew.github.io/assets/img/nijil-mathew.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Nijil Mathew in a suit and tie">
+  <meta property="og:locale" content="en_AU">
+  <meta property="profile:first_name" content="Nijil">
+  <meta property="profile:last_name" content="Mathew">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script>
+    // Apply the saved theme before first paint to avoid a light/dark flash.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') d.dataset.theme = t; } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nijil Mathew",
+    "url": "https://nijil-mathew.github.io/",
+    "image": "https://nijil-mathew.github.io/assets/img/nijil-mathew.jpg",
+    "jobTitle": "Research Assistant - Power Systems and Grid Connection",
+    "worksFor": { "@type": "Organization", "name": "Siemens Swinburne Energy Transition Hub, Swinburne University of Technology" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Swinburne University of Technology" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "VIC", "addressCountry": "AU" },
+    "sameAs": ["https://www.linkedin.com/in/nijil3"],
+    "knowsAbout": ["Grid connection", "AEMO DMAT", "Power system studies", "Battery energy storage systems", "Grid-forming inverters", "PSS/E", "PSCAD", "PSS SINCAL", "Python"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Nijil Mathew, back to top">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span class="brand-name">Nijil Mathew</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle icon-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-list">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#credentials">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle icon-btn" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Power systems &middot; Grid connection &middot; BESS</p>
+          <h1 id="hero-title">Nijil Mathew</h1>
+          <p class="hero-role">Research Assistant, Siemens Swinburne Energy Transition Hub</p>
+          <p class="hero-lead">
+            Grid connection and power system studies for inverter-based generation and
+            battery energy storage systems, in PSS/E, PSCAD and PSS SINCAL, with the
+            simulation workflows automated in Python.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-secondary" href="assets/docs/Nijil-Mathew-CV.pdf" download>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              Download CV <span class="btn-note">PDF</span>
+            </a>
+          </div>
+          <ul class="hero-meta">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Melbourne, Victoria, Australia
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>
+              BEng (Hons), Swinburne University of Technology
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-portrait">
+          <img src="assets/img/portrait.jpg" width="400" height="500" alt="Portrait of Nijil Mathew in a suit and tie" fetchpriority="high">
+        </div>
+      </div>
+
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1600 240" preserveAspectRatio="none" focusable="false">
+          <g class="wave-track">
+          <path class="phase phase-a" d="M0 120.0 L8 127.8 L16 135.4 L24 142.8 L32 149.9 L40 156.4 L48 162.4 L56 167.8 L64 172.3 L72 176.1 L80 179.0 L88 180.9 L96 181.9 L104 181.9 L112 180.9 L120 179.0 L128 176.1 L136 172.3 L144 167.8 L152 162.4 L160 156.4 L168 149.9 L176 142.8 L184 135.4 L192 127.8 L200 120.0 L208 112.2 L216 104.6 L224 97.2 L232 90.1 L240 83.6 L248 77.6 L256 72.2 L264 67.7 L272 63.9 L280 61.0 L288 59.1 L296 58.1 L304 58.1 L312 59.1 L320 61.0 L328 63.9 L336 67.7 L344 72.2 L352 77.6 L360 83.6 L368 90.1 L376 97.2 L384 104.6 L392 112.2 L400 120.0 L408 127.8 L416 135.4 L424 142.8 L432 149.9 L440 156.4 L448 162.4 L456 167.8 L464 172.3 L472 176.1 L480 179.0 L488 180.9 L496 181.9 L504 181.9 L512 180.9 L520 179.0 L528 176.1 L536 172.3 L544 167.8 L552 162.4 L560 156.4 L568 149.9 L576 142.8 L584 135.4 L592 127.8 L600 120.0 L608 112.2 L616 104.6 L624 97.2 L632 90.1 L640 83.6 L648 77.6 L656 72.2 L664 67.7 L672 63.9 L680 61.0 L688 59.1 L696 58.1 L704 58.1 L712 59.1 L720 61.0 L728 63.9 L736 67.7 L744 72.2 L752 77.6 L760 83.6 L768 90.1 L776 97.2 L784 104.6 L792 112.2 L800 120.0 L808 127.8 L816 135.4 L824 142.8 L832 149.9 L840 156.4 L848 162.4 L856 167.8 L864 172.3 L872 176.1 L880 179.0 L888 180.9 L896 181.9 L904 181.9 L912 180.9 L920 179.0 L928 176.1 L936 172.3 L944 167.8 L952 162.4 L960 156.4 L968 149.9 L976 142.8 L984 135.4 L992 127.8 L1000 120.0 L1008 112.2 L1016 104.6 L1024 97.2 L1032 90.1 L1040 83.6 L1048 77.6 L1056 72.2 L1064 67.7 L1072 63.9 L1080 61.0 L1088 59.1 L1096 58.1 L1104 58.1 L1112 59.1 L1120 61.0 L1128 63.9 L1136 67.7 L1144 72.2 L1152 77.6 L1160 83.6 L1168 90.1 L1176 97.2 L1184 104.6 L1192 112.2 L1200 120.0 L1208 127.8 L1216 135.4 L1224 142.8 L1232 149.9 L1240 156.4 L1248 162.4 L1256 167.8 L1264 172.3 L1272 176.1 L1280 179.0 L1288 180.9 L1296 181.9 L1304 181.9 L1312 180.9 L1320 179.0 L1328 176.1 L1336 172.3 L1344 167.8 L1352 162.4 L1360 156.4 L1368 149.9 L1376 142.8 L1384 135.4 L1392 127.8 L1400 120.0 L1408 112.2 L1416 104.6 L1424 97.2 L1432 90.1 L1440 83.6 L1448 77.6 L1456 72.2 L1464 67.7 L1472 63.9 L1480 61.0 L1488 59.1 L1496 58.1 L1504 58.1 L1512 59.1 L1520 61.0 L1528 63.9 L1536 67.7 L1544 72.2 L1552 77.6 L1560 83.6 L1568 90.1 L1576 97.2 L1584 104.6 L1592 112.2 L1600 120.0 L1608 127.8 L1616 135.4 L1624 142.8 L1632 149.9 L1640 156.4 L1648 162.4 L1656 167.8 L1664 172.3 L1672 176.1 L1680 179.0 L1688 180.9 L1696 181.9 L1704 181.9 L1712 180.9 L1720 179.0 L1728 176.1 L1736 172.3 L1744 167.8 L1752 162.4 L1760 156.4 L1768 149.9 L1776 142.8 L1784 135.4 L1792 127.8 L1800 120.0 L1808 112.2 L1816 104.6 L1824 97.2 L1832 90.1 L1840 83.6 L1848 77.6 L1856 72.2 L1864 67.7 L1872 63.9 L1880 61.0 L1888 59.1 L1896 58.1 L1904 58.1 L1912 59.1 L1920 61.0 L1928 63.9 L1936 67.7 L1944 72.2 L1952 77.6 L1960 83.6 L1968 90.1 L1976 97.2 L1984 104.6 L1992 112.2 L2000 120.0"/>
+          <path class="phase phase-b" d="M0 66.3 L8 62.8 L16 60.3 L24 58.7 L32 58.0 L40 58.3 L48 59.6 L56 61.9 L64 65.1 L72 69.1 L80 73.9 L88 79.5 L96 85.7 L104 92.4 L112 99.6 L120 107.1 L128 114.8 L136 122.6 L144 130.3 L152 137.9 L160 145.2 L168 152.1 L176 158.5 L184 164.3 L192 169.4 L200 173.7 L208 177.2 L216 179.7 L224 181.3 L232 182.0 L240 181.7 L248 180.4 L256 178.1 L264 174.9 L272 170.9 L280 166.1 L288 160.5 L296 154.3 L304 147.6 L312 140.4 L320 132.9 L328 125.2 L336 117.4 L344 109.7 L352 102.1 L360 94.8 L368 87.9 L376 81.5 L384 75.7 L392 70.6 L400 66.3 L408 62.8 L416 60.3 L424 58.7 L432 58.0 L440 58.3 L448 59.6 L456 61.9 L464 65.1 L472 69.1 L480 73.9 L488 79.5 L496 85.7 L504 92.4 L512 99.6 L520 107.1 L528 114.8 L536 122.6 L544 130.3 L552 137.9 L560 145.2 L568 152.1 L576 158.5 L584 164.3 L592 169.4 L600 173.7 L608 177.2 L616 179.7 L624 181.3 L632 182.0 L640 181.7 L648 180.4 L656 178.1 L664 174.9 L672 170.9 L680 166.1 L688 160.5 L696 154.3 L704 147.6 L712 140.4 L720 132.9 L728 125.2 L736 117.4 L744 109.7 L752 102.1 L760 94.8 L768 87.9 L776 81.5 L784 75.7 L792 70.6 L800 66.3 L808 62.8 L816 60.3 L824 58.7 L832 58.0 L840 58.3 L848 59.6 L856 61.9 L864 65.1 L872 69.1 L880 73.9 L888 79.5 L896 85.7 L904 92.4 L912 99.6 L920 107.1 L928 114.8 L936 122.6 L944 130.3 L952 137.9 L960 145.2 L968 152.1 L976 158.5 L984 164.3 L992 169.4 L1000 173.7 L1008 177.2 L1016 179.7 L1024 181.3 L1032 182.0 L1040 181.7 L1048 180.4 L1056 178.1 L1064 174.9 L1072 170.9 L1080 166.1 L1088 160.5 L1096 154.3 L1104 147.6 L1112 140.4 L1120 132.9 L1128 125.2 L1136 117.4 L1144 109.7 L1152 102.1 L1160 94.8 L1168 87.9 L1176 81.5 L1184 75.7 L1192 70.6 L1200 66.3 L1208 62.8 L1216 60.3 L1224 58.7 L1232 58.0 L1240 58.3 L1248 59.6 L1256 61.9 L1264 65.1 L1272 69.1 L1280 73.9 L1288 79.5 L1296 85.7 L1304 92.4 L1312 99.6 L1320 107.1 L1328 114.8 L1336 122.6 L1344 130.3 L1352 137.9 L1360 145.2 L1368 152.1 L1376 158.5 L1384 164.3 L1392 169.4 L1400 173.7 L1408 177.2 L1416 179.7 L1424 181.3 L1432 182.0 L1440 181.7 L1448 180.4 L1456 178.1 L1464 174.9 L1472 170.9 L1480 166.1 L1488 160.5 L1496 154.3 L1504 147.6 L1512 140.4 L1520 132.9 L1528 125.2 L1536 117.4 L1544 109.7 L1552 102.1 L1560 94.8 L1568 87.9 L1576 81.5 L1584 75.7 L1592 70.6 L1600 66.3 L1608 62.8 L1616 60.3 L1624 58.7 L1632 58.0 L1640 58.3 L1648 59.6 L1656 61.9 L1664 65.1 L1672 69.1 L1680 73.9 L1688 79.5 L1696 85.7 L1704 92.4 L1712 99.6 L1720 107.1 L1728 114.8 L1736 122.6 L1744 130.3 L1752 137.9 L1760 145.2 L1768 152.1 L1776 158.5 L1784 164.3 L1792 169.4 L1800 173.7 L1808 177.2 L1816 179.7 L1824 181.3 L1832 182.0 L1840 181.7 L1848 180.4 L1856 178.1 L1864 174.9 L1872 170.9 L1880 166.1 L1888 160.5 L1896 154.3 L1904 147.6 L1912 140.4 L1920 132.9 L1928 125.2 L1936 117.4 L1944 109.7 L1952 102.1 L1960 94.8 L1968 87.9 L1976 81.5 L1984 75.7 L1992 70.6 L2000 66.3"/>
+          <path class="phase phase-c" d="M0 173.7 L8 169.4 L16 164.3 L24 158.5 L32 152.1 L40 145.2 L48 137.9 L56 130.3 L64 122.6 L72 114.8 L80 107.1 L88 99.6 L96 92.4 L104 85.7 L112 79.5 L120 73.9 L128 69.1 L136 65.1 L144 61.9 L152 59.6 L160 58.3 L168 58.0 L176 58.7 L184 60.3 L192 62.8 L200 66.3 L208 70.6 L216 75.7 L224 81.5 L232 87.9 L240 94.8 L248 102.1 L256 109.7 L264 117.4 L272 125.2 L280 132.9 L288 140.4 L296 147.6 L304 154.3 L312 160.5 L320 166.1 L328 170.9 L336 174.9 L344 178.1 L352 180.4 L360 181.7 L368 182.0 L376 181.3 L384 179.7 L392 177.2 L400 173.7 L408 169.4 L416 164.3 L424 158.5 L432 152.1 L440 145.2 L448 137.9 L456 130.3 L464 122.6 L472 114.8 L480 107.1 L488 99.6 L496 92.4 L504 85.7 L512 79.5 L520 73.9 L528 69.1 L536 65.1 L544 61.9 L552 59.6 L560 58.3 L568 58.0 L576 58.7 L584 60.3 L592 62.8 L600 66.3 L608 70.6 L616 75.7 L624 81.5 L632 87.9 L640 94.8 L648 102.1 L656 109.7 L664 117.4 L672 125.2 L680 132.9 L688 140.4 L696 147.6 L704 154.3 L712 160.5 L720 166.1 L728 170.9 L736 174.9 L744 178.1 L752 180.4 L760 181.7 L768 182.0 L776 181.3 L784 179.7 L792 177.2 L800 173.7 L808 169.4 L816 164.3 L824 158.5 L832 152.1 L840 145.2 L848 137.9 L856 130.3 L864 122.6 L872 114.8 L880 107.1 L888 99.6 L896 92.4 L904 85.7 L912 79.5 L920 73.9 L928 69.1 L936 65.1 L944 61.9 L952 59.6 L960 58.3 L968 58.0 L976 58.7 L984 60.3 L992 62.8 L1000 66.3 L1008 70.6 L1016 75.7 L1024 81.5 L1032 87.9 L1040 94.8 L1048 102.1 L1056 109.7 L1064 117.4 L1072 125.2 L1080 132.9 L1088 140.4 L1096 147.6 L1104 154.3 L1112 160.5 L1120 166.1 L1128 170.9 L1136 174.9 L1144 178.1 L1152 180.4 L1160 181.7 L1168 182.0 L1176 181.3 L1184 179.7 L1192 177.2 L1200 173.7 L1208 169.4 L1216 164.3 L1224 158.5 L1232 152.1 L1240 145.2 L1248 137.9 L1256 130.3 L1264 122.6 L1272 114.8 L1280 107.1 L1288 99.6 L1296 92.4 L1304 85.7 L1312 79.5 L1320 73.9 L1328 69.1 L1336 65.1 L1344 61.9 L1352 59.6 L1360 58.3 L1368 58.0 L1376 58.7 L1384 60.3 L1392 62.8 L1400 66.3 L1408 70.6 L1416 75.7 L1424 81.5 L1432 87.9 L1440 94.8 L1448 102.1 L1456 109.7 L1464 117.4 L1472 125.2 L1480 132.9 L1488 140.4 L1496 147.6 L1504 154.3 L1512 160.5 L1520 166.1 L1528 170.9 L1536 174.9 L1544 178.1 L1552 180.4 L1560 181.7 L1568 182.0 L1576 181.3 L1584 179.7 L1592 177.2 L1600 173.7 L1608 169.4 L1616 164.3 L1624 158.5 L1632 152.1 L1640 145.2 L1648 137.9 L1656 130.3 L1664 122.6 L1672 114.8 L1680 107.1 L1688 99.6 L1696 92.4 L1704 85.7 L1712 79.5 L1720 73.9 L1728 69.1 L1736 65.1 L1744 61.9 L1752 59.6 L1760 58.3 L1768 58.0 L1776 58.7 L1784 60.3 L1792 62.8 L1800 66.3 L1808 70.6 L1816 75.7 L1824 81.5 L1832 87.9 L1840 94.8 L1848 102.1 L1856 109.7 L1864 117.4 L1872 125.2 L1880 132.9 L1888 140.4 L1896 147.6 L1904 154.3 L1912 160.5 L1920 166.1 L1928 170.9 L1936 174.9 L1944 178.1 L1952 180.4 L1960 181.7 L1968 182.0 L1976 181.3 L1984 179.7 L1992 177.2 L2000 173.7"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="stats" aria-label="Selected work in numbers">
+      <div class="container">
+        <ul class="stats-grid">
+          <li class="reveal">
+            <span class="stat-value">36</span>
+            <span class="stat-label">AEMO DMAT balanced fault tests automated in Python (Tests 1 to 36)</span>
+          </li>
+          <li class="reveal">
+            <span class="stat-value">45</span>
+            <span class="stat-label">test cases benchmarking a vendor BESS inverter PSS/E model against PSCAD and hardware results</span>
+          </li>
+          <li class="reveal">
+            <span class="stat-value">160+</span>
+            <span class="stat-label">RMS dynamic simulation cases batch-run and post-processed with Python tools</span>
+          </li>
+          <li class="reveal">
+            <span class="stat-value">~11,100</span>
+            <span class="stat-label">nodes in the distribution network studied in PSS SINCAL</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container section-grid">
+        <header class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="about-title">About</h2>
+        </header>
+        <div class="section-body">
+          <div class="prose reveal">
+            <p class="lede">
+              I am an Electrical and Electronics Engineering (Honours) graduate of Swinburne University
+              of Technology and a Research Assistant at the Siemens Swinburne Energy Transition Hub
+              (SSET&nbsp;Hub) in Melbourne.
+            </p>
+            <p>
+              My work covers grid connection and power system studies for inverter-based generation and
+              battery energy storage systems (BESS): AEMO DMAT studies, PSS/E against PSCAD model
+              benchmarking, fault ride-through, RMS and EMT dynamic studies, load flow, short circuit and
+              islanding studies. I automate simulation workflows in Python and prepare the technical
+              reports that go with them.
+            </p>
+          </div>
+          <dl class="facts reveal">
+            <div><dt>Current role</dt><dd>Research Assistant, SSET Hub (since Nov 2025)</dd></div>
+            <div><dt>Focus</dt><dd>Grid connection, BESS, inverter-based generation</dd></div>
+            <div><dt>Main tools</dt><dd>PSS/E, PSCAD, PSS SINCAL, Python</dd></div>
+            <div><dt>Based in</dt><dd>Melbourne, Victoria, Australia</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container section-grid">
+        <header class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="experience-title">Experience</h2>
+        </header>
+        <div class="section-body">
+          <ol class="timeline">
+            <li class="role reveal">
+              <div class="role-head">
+                <h3>Research Assistant</h3>
+                <p class="role-date"><time datetime="2025-11">Nov 2025</time> &ndash; Present</p>
+              </div>
+              <p class="role-org">Siemens Swinburne Energy Transition Hub (SSET Hub), Swinburne University of Technology</p>
+              <ul class="role-points">
+                <li>Supported AEMO Dynamic Model Acceptance Test (DMAT) studies of inverter-based generation models in PSS/E, in accordance with the AEMO DMAT Guideline.</li>
+                <li>Developed Python scripts (psspy, dyntools) to automate the DMAT balanced fault test suite (Tests 1 to 36), covering case set-up, fault application, result extraction and plotting.</li>
+                <li>Benchmarked a vendor BESS inverter PSS/E model against the vendor&rsquo;s PSCAD and hardware test results across 45 test cases, including LVRT, HVRT and low-SCR conditions, and prepared the benchmark report.</li>
+                <li>Supported the delivery of the Hub&rsquo;s PSS/E and PSS SINCAL industry training courses.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools and topics">
+                <li>AEMO DMAT</li><li>PSS/E</li><li>PSCAD</li><li>Python</li><li>BESS</li><li>LVRT / HVRT</li>
+              </ul>
+            </li>
+
+            <li class="role reveal">
+              <div class="role-head">
+                <h3>Power Systems Analyst <span class="role-sub">Islanded Operation and BESS Grid Study</span></h3>
+                <p class="role-date"><time datetime="2026-10">Oct 2026</time> &ndash; Present</p>
+              </div>
+              <p class="role-org">SSET Hub, with Siemens, for an international utility client</p>
+              <ul class="role-points">
+                <li>Performed steady-state studies in PSS SINCAL on a distribution network of approximately 11,100 nodes, covering load flow, IEC 60909 short-circuit analysis, islanding, hosting capacity and N-1 contingency analysis.</li>
+                <li>Conducted RMS dynamic simulations of islanded operation, including governor and excitation step responses, planned separation, generator trips with under-frequency load shedding, operation on grid-forming BESS and network faults with a range of clearing times.</li>
+                <li>Developed Python tools to batch-run and post-process more than 160 dynamic simulation cases.</li>
+                <li>Prepared the technical study reports and independently verified team results.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools and topics">
+                <li>PSS SINCAL</li><li>Load flow</li><li>IEC 60909</li><li>N-1 contingency</li><li>RMS dynamics</li><li>Grid-forming BESS</li>
+              </ul>
+            </li>
+
+            <li class="role reveal">
+              <div class="role-head">
+                <h3>Training Module Developer <span class="role-sub">System Design Training Academy (AEMO)</span></h3>
+                <p class="role-date"><time datetime="2026-05">May 2026</time> &ndash; <time datetime="2026-10">Oct 2026</time></p>
+              </div>
+              <p class="role-org">SSET Hub, project for the Australian Energy Market Operator (AEMO)</p>
+              <ul class="role-points">
+                <li>Developed technical training modules for AEMO graduate power system engineers, covering generator tuning and system strength, EMT and RMS modelling, frequency scan analysis and small-signal stability.</li>
+                <li>Designed hands-on PSS/E and PSCAD exercises based on a solar farm model, including benchmarking of the PSS/E model against PSCAD at short-circuit ratios from 10 down to 1.</li>
+                <li>Refined the training material through technical reviews with AEMO subject matter experts.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools and topics">
+                <li>PSS/E</li><li>PSCAD</li><li>EMT / RMS</li><li>System strength</li><li>Small-signal stability</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container section-grid">
+        <header class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="projects-title">Engineering projects</h2>
+        </header>
+        <div class="section-body">
+          <div class="cards">
+            <article class="card reveal">
+              <p class="card-date">2026</p>
+              <h3>PEM Fuel Cell Plant Models for PSS/E</h3>
+              <ul class="card-points">
+                <li>Developed user-written PSS/E dynamic models in Fortran for a 16&nbsp;MW PEM fuel cell plant, with grid-following and grid-forming control variants.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools and topics">
+                <li>PSS/E</li><li>Fortran</li><li>Grid-forming</li><li>Grid-following</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <p class="card-date"><time datetime="2025-08">Aug 2025</time> &ndash; <time datetime="2026-06">Jun 2026</time></p>
+              <h3>High-Power EV Charging Station: Grid Stability and Power Quality Control</h3>
+              <ul class="card-points">
+                <li>Designed a D-STATCOM to regulate voltage and mitigate harmonics for 150 to 350&nbsp;kW EV fast chargers.</li>
+                <li>Developed a PLL-synchronised dq-frame control model in MATLAB/Simulink, achieving IEEE 519 compliance with THD below 5% and voltage within &plusmn;5% under peak charging load.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools and topics">
+                <li>MATLAB/Simulink</li><li>D-STATCOM</li><li>IEEE 519</li><li>Power quality</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <p class="card-date"><time datetime="2025-11">Nov 2025</time></p>
+              <h3>Impact of EV Charging on Voltage Stability</h3>
+              <ul class="card-points">
+                <li>Modelled a 110/10&nbsp;kV radial feeder with EV charging load and renewable generation in PSS SINCAL.</li>
+                <li>Performed Newton-Raphson load flow analysis to assess voltage profiles and stability margins, and recommended reactive power control strategies.</li>
+              </ul>
+              <ul class="tags" aria-label="Tools and topics">
+                <li>PSS SINCAL</li><li>Load flow</li><li>Voltage stability</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container section-grid">
+        <header class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="skills-title">Skills</h2>
+        </header>
+        <div class="section-body">
+          <div class="skill-groups">
+            <div class="skill-group reveal">
+              <h3>Grid connection</h3>
+              <ul class="chips">
+                <li>AEMO DMAT</li><li>PSS/E against PSCAD model benchmarking</li><li>Fault ride-through (LVRT, HVRT)</li><li>RMS and EMT dynamic studies</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Power system studies</h3>
+              <ul class="chips">
+                <li>Load flow</li><li>Short circuit (IEC 60909)</li><li>Islanding and load shedding</li><li>BESS and grid-forming inverters</li><li>Hosting capacity</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Software</h3>
+              <ul class="chips">
+                <li>PSS/E</li><li>PSCAD</li><li>PSS SINCAL</li><li>PowerWorld Simulator</li><li>MATLAB/Simulink</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Programming</h3>
+              <ul class="chips">
+                <li>Python (psspy, dyntools)</li><li>Fortran</li><li>C/C++</li><li>LabVIEW</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CREDENTIALS ============ -->
+    <section class="section" id="credentials" aria-labelledby="credentials-title">
+      <div class="container section-grid">
+        <header class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="credentials-title">Education &amp; credentials</h2>
+        </header>
+        <div class="section-body">
+
+          <h3 class="sub-title">Education</h3>
+          <ul class="entries">
+            <li class="entry reveal">
+              <div>
+                <p class="entry-title">Bachelor of Engineering (Honours), Electrical and Electronics</p>
+                <p class="entry-org">Swinburne University of Technology</p>
+              </div>
+              <p class="entry-date"><time datetime="2023-08">Aug 2023</time> &ndash; <time datetime="2026-12">Dec 2026</time></p>
+            </li>
+            <li class="entry reveal">
+              <div>
+                <p class="entry-title">Diploma of Engineering</p>
+                <p class="entry-org">Swinburne University of Technology</p>
+              </div>
+              <p class="entry-date"><time datetime="2022-10">Oct 2022</time> &ndash; <time datetime="2023-06">Jun 2023</time></p>
+            </li>
+          </ul>
+
+          <h3 class="sub-title">Industrial training</h3>
+          <ul class="certs">
+            <li class="cert reveal">
+              <a class="cert-thumb" href="assets/img/cert-psse-module1.jpg" data-lightbox
+                 data-caption="Certificate of Completion: Industrial Training Course, PSS®E Module 1, 10 to 14 November 2025">
+                <img src="assets/img/cert-psse-module1.jpg" width="904" height="1280" loading="lazy" alt="Certificate of Completion, PSS®E Module 1">
+                <span class="cert-zoom">View</span>
+              </a>
+              <div class="cert-text">
+                <p class="entry-title">PSS/E Industrial Training, Module 1</p>
+                <p class="entry-org">Siemens Swinburne Energy Transition Hub</p>
+                <p class="entry-date"><time datetime="2025-11-10">10</time>&ndash;<time datetime="2025-11-14">14 Nov 2025</time></p>
+              </div>
+            </li>
+            <li class="cert reveal">
+              <a class="cert-thumb" href="assets/img/cert-sincal-module1.jpg" data-lightbox
+                 data-caption="Certificate of Completion: Industrial Training Course, PSS®SINCAL Module 1, 1 to 5 December 2025">
+                <img src="assets/img/cert-sincal-module1.jpg" width="343" height="491" loading="lazy" alt="Certificate of Completion, PSS®SINCAL Module 1">
+                <span class="cert-zoom">View</span>
+              </a>
+              <div class="cert-text">
+                <p class="entry-title">PSS SINCAL Industrial Training, Module 1</p>
+                <p class="entry-org">Siemens Swinburne Energy Transition Hub</p>
+                <p class="entry-date"><time datetime="2025-12-01">1</time>&ndash;<time datetime="2025-12-05">5 Dec 2025</time></p>
+              </div>
+            </li>
+            <li class="cert reveal">
+              <span class="cert-thumb cert-thumb-empty" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+              </span>
+              <div class="cert-text">
+                <p class="entry-title">PSS/E Industrial Training, Module 2</p>
+                <p class="entry-org">Siemens Swinburne Energy Transition Hub</p>
+                <p class="entry-date"><time datetime="2026-02">Feb 2026</time></p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="gallery">
+            <figure class="reveal">
+              <a href="assets/img/photo-psse-module1.jpg" data-lightbox
+                 data-caption="PSS/E Module 1 certificate presentation at the Siemens Swinburne Energy Transition Hub">
+                <img src="assets/img/photo-psse-module1.jpg" width="1280" height="960" loading="lazy"
+                     alt="Nijil Mathew holding a certificate, standing between two colleagues in front of the Siemens Swinburne Energy Transition Hub sign">
+              </a>
+              <figcaption>PSS/E Module 1 certificate presentation, SSET Hub</figcaption>
+            </figure>
+            <figure class="reveal">
+              <a href="assets/img/photo-sincal-module1.jpg" data-lightbox
+                 data-caption="PSS SINCAL Module 1 certificate presentation, December 2025">
+                <img src="assets/img/photo-sincal-module1.jpg" width="1280" height="960" loading="lazy"
+                     alt="Nijil Mathew holding a framed certificate, standing between two colleagues">
+              </a>
+              <figcaption>PSS SINCAL Module 1 certificate presentation, December 2025</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="sub-title">Publication</h3>
+          <article class="paper reveal">
+            <p class="paper-status">Submitted &middot; ICEI 2026</p>
+            <p class="paper-title">Autonomous fuzzy energy management for vehicle-to-grid support in a bidirectional EV fast-charging system</p>
+            <p class="paper-authors">
+              Wickramarachchi, A.L., <strong>Mathew, N.S.</strong>, Kavalchuk, I., Thirunavukkarasu, G.S.,
+              Ahmed, K. and Seyedmahmoudian, M. (2026)
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container section-grid">
+        <header class="section-head">
+          <p class="section-index">06</p>
+          <h2 id="contact-title">Contact</h2>
+        </header>
+        <div class="section-body">
+          <p class="contact-lead reveal">For work enquiries or collaboration, email is the quickest way to reach me. References are available on request.</p>
+          <ul class="contact-list reveal">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:mathewnijil3@gmail.com">mathewnijil3@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="mathewnijil3@gmail.com">Copy</button>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+              <a href="https://www.linkedin.com/in/nijil3" rel="me noopener" target="_blank">linkedin.com/in/nijil3<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span>Melbourne, Victoria, Australia</span>
+            </li>
+          </ul>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="mailto:mathewnijil3@gmail.com">Send an email</a>
+            <a class="btn btn-secondary" href="assets/docs/Nijil-Mathew-CV.pdf" download>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              Download CV <span class="btn-note">PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span data-year>2026</span> Nijil Mathew</p>
+      <a href="#top" class="to-top">Back to top
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Image viewer">
+    <form method="dialog">
+      <button class="lightbox-close icon-btn" aria-label="Close">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </form>
+    <figure>
+      <!-- The image is inserted by main.js when a picture is opened. -->
+      <figcaption></figcaption>
+    </figure>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
