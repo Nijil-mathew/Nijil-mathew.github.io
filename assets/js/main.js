@@ -20,7 +20,7 @@
     themeBtn.setAttribute('aria-pressed', String(dark));
     themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
     var meta = $$('meta[name="theme-color"]');
-    meta.forEach(function (m) { m.setAttribute('content', dark ? '#0e1115' : '#f6f5f1'); });
+    meta.forEach(function (m) { m.setAttribute('content', dark ? '#0b111e' : '#f5f7fa'); });
   }
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {

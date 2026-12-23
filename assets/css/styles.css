@@ -9,18 +9,18 @@
 
 /* ---------- 1. Tokens ---------- */
 :root {
-  --bg: #f6f5f1;
+  --bg: #f5f7fa;
   --surface: #ffffff;
-  --surface-2: #efede7;
-  --text: #16181d;
-  --muted: #565d6b;
-  --line: #e0ddd5;
-  --accent: #a8471f;          /* copper */
+  --surface-2: #eaeef4;
+  --text: #111827;
+  --muted: #4b5563;
+  --line: #dbe1ea;
+  --accent: #1d4ed8;          /* blue */
   --accent-ink: #ffffff;      /* text on accent */
-  --accent-soft: rgba(168, 71, 31, 0.09);
-  --wave-a: #a8471f;
-  --wave-b: #6c7a90;
-  --wave-c: #c29a6b;
+  --accent-soft: rgba(29, 78, 216, 0.08);
+  --wave-a: #1d4ed8;
+  --wave-b: #0d9488;
+  --wave-c: #94a3b8;
   --shadow: 0 1px 2px rgba(20, 20, 30, 0.04), 0 8px 24px rgba(20, 20, 30, 0.06);
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -37,35 +37,35 @@
 /* Dark: follows the OS unless the visitor picked a theme with the toggle. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0e1115;
-    --surface: #151920;
-    --surface-2: #1b2028;
-    --text: #e9e7e2;
-    --muted: #a0a7b3;
-    --line: #272d36;
-    --accent: #e8925f;
-    --accent-ink: #1a0e07;
-    --accent-soft: rgba(232, 146, 95, 0.12);
-    --wave-a: #e8925f;
-    --wave-b: #7d8ba3;
-    --wave-c: #b89466;
+    --bg: #0b111e;
+    --surface: #111a2b;
+    --surface-2: #172236;
+    --text: #e6ebf3;
+    --muted: #a3aec2;
+    --line: #233049;
+    --accent: #7aa2ff;
+    --accent-ink: #061235;
+    --accent-soft: rgba(122, 162, 255, 0.12);
+    --wave-a: #7aa2ff;
+    --wave-b: #2dd4bf;
+    --wave-c: #7d8ba3;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0e1115;
-  --surface: #151920;
-  --surface-2: #1b2028;
-  --text: #e9e7e2;
-  --muted: #a0a7b3;
-  --line: #272d36;
-  --accent: #e8925f;
-  --accent-ink: #1a0e07;
-  --accent-soft: rgba(232, 146, 95, 0.12);
-  --wave-a: #e8925f;
-  --wave-b: #7d8ba3;
-  --wave-c: #b89466;
+  --bg: #0b111e;
+  --surface: #111a2b;
+  --surface-2: #172236;
+  --text: #e6ebf3;
+  --muted: #a3aec2;
+  --line: #233049;
+  --accent: #7aa2ff;
+  --accent-ink: #061235;
+  --accent-soft: rgba(122, 162, 255, 0.12);
+  --wave-a: #7aa2ff;
+  --wave-b: #2dd4bf;
+  --wave-c: #7d8ba3;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
   color-scheme: dark;
 }
